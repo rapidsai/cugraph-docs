@@ -1,7 +1,7 @@
 API Reference
 =============
 
-The API reference is organized by cuGraph component and reflects the 26.10
+The API reference is organized by cuGraph component and reflects the 27.02
 nightly packages.
 
 Traditional Graph Analytics in Python

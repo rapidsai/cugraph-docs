@@ -1,6 +1,6 @@
 # Install WholeGraph
 
-WholeGraph 26.10 is distributed as two packages:
+WholeGraph 27.02 is distributed as two packages:
 
 - `libwholegraph` contains the native C/CUDA library.
 - `pylibwholegraph` contains the Python and PyTorch-facing API and depends on
@@ -12,12 +12,12 @@ WSL2.
 
 ## Conda
 
-Install the Python API and native dependency from the 26.10 nightly channel:
+Install the Python API and native dependency from the 27.02 nightly channel:
 
 ```bash
 conda install \
   -c rapidsai-nightly -c conda-forge \
-  pylibwholegraph=26.10 cuda-version=13.4
+  pylibwholegraph=27.02 cuda-version=13.4
 ```
 
 Native C/CUDA users can install only `libwholegraph`:
@@ -25,7 +25,7 @@ Native C/CUDA users can install only `libwholegraph`:
 ```bash
 conda install \
   -c rapidsai-nightly -c conda-forge \
-  libwholegraph=26.10 cuda-version=13.4
+  libwholegraph=27.02 cuda-version=13.4
 ```
 
 Choose a CUDA version supported by the
@@ -34,14 +34,13 @@ NVIDIA driver.
 
 ## pip
 
-CUDA-X wheels use a CUDA-major suffix. For CUDA 13, install the 26.10 nightly
+CUDA-X wheels use a CUDA-major suffix. For CUDA 13, install the 27.02 nightly
 Python package with:
 
 ```bash
 python -m pip install \
-  --extra-index-url=https://pypi.nvidia.com \
   --extra-index-url=https://pypi.anaconda.org/rapidsai-wheels-nightly/simple \
-  "pylibwholegraph-cu13==26.10.*"
+  "pylibwholegraph-cu13==27.02.*"
 ```
 
 Use `pylibwholegraph-cu12` on a supported CUDA 12 configuration. Installing

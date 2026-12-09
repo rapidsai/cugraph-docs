@@ -47,10 +47,10 @@ pip install nx-cugraph-cu12 --extra-index-url https://pypi.anaconda.org/rapidsai
 
 ```bash
 # CUDA 13
-pip install nx-cugraph-cu13 --extra-index-url https://pypi.nvidia.com
+pip install nx-cugraph-cu13
 
 # CUDA 12
-pip install nx-cugraph-cu12 --extra-index-url https://pypi.nvidia.com
+pip install nx-cugraph-cu12
 ```
 
 <div style="border: 1px solid #ccc; background-color: #f9f9f9; padding: 10px; border-radius: 5px;">

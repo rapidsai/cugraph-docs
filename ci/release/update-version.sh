@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright (c) 2018-2025, NVIDIA CORPORATION.
+# Copyright (c) 2018-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
 # You may obtain a copy of the License at
@@ -129,5 +129,5 @@ done
 
 # Update container_image version in workflow files
 for FILE in .github/workflows/*.yaml; do
-  sed_runner "s/rapidsai\/ci-conda:[0-9][0-9].[0-9][0-9]-latest/rapidsai\/ci-conda:${NEXT_SHORT_TAG}-latest/g" "${FILE}"
+  sed_runner "s/rapidsai\/ci-conda:[0-9][0-9]\.[0-9][0-9]-/rapidsai\/ci-conda:${NEXT_SHORT_TAG}-/g" "${FILE}"
 done

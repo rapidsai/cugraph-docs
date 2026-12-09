@@ -6,7 +6,7 @@ build installs both `libwholegraph` and `pylibwholegraph`.
 
 ## Prerequisites
 
-Use a Linux system and CUDA version supported by RAPIDS 26.10. The generated
+Use a Linux system and CUDA version supported by RAPIDS 27.02. The generated
 development environment in the repository is the authoritative dependency
 list.
 

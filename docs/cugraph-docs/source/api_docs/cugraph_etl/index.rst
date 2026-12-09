@@ -45,6 +45,6 @@ destination column, and a table that maps each integer vertex identifier to the
 original vertex columns. The function throws ``cugraph::logic_error`` if
 renumbering fails.
 
-See the `26.10 source declaration
+See the `27.02 source declaration
 <https://github.com/rapidsai/cugraph/blob/main/cpp/libcugraph_etl/include/cugraph_etl/functions.hpp>`_
 for the authoritative header.

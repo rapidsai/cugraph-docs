@@ -3,7 +3,7 @@ libcuGraph primitives API
 
 The C++ primitives API provides the lower-level building blocks used to
 implement graph algorithms. The reference includes every public header in
-``cpp/include/cugraph/prims`` in the 26.10 nightly source.
+``cpp/include/cugraph/prims`` in the 27.02 nightly source.
 
 .. toctree::
    :maxdepth: 1
