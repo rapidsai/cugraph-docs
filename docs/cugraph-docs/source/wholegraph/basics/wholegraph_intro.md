@@ -38,4 +38,4 @@ operations.
 
 See [WholeMemory concepts](wholememory_intro.md) for the memory modes and
 operations, and the [WholeGraph API reference](../../api_docs/wholegraph/index.rst)
-for the complete 27.02 interfaces.
+for the complete interfaces.

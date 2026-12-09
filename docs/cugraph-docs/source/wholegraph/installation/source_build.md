@@ -6,9 +6,8 @@ build installs both `libwholegraph` and `pylibwholegraph`.
 
 ## Prerequisites
 
-Use a Linux system and CUDA version supported by RAPIDS 27.02. The generated
-development environment in the repository is the authoritative dependency
-list.
+Use a Linux system and CUDA version supported by RAPIDS.
+See https://docs.nvidia.com/datascience/platform-support/
 
 ```bash
 git clone https://github.com/rapidsai/cugraph-gnn.git
@@ -17,6 +16,7 @@ cd cugraph-gnn
 conda env create \
   --name cugraph_gnn_dev \
   --file conda/environments/all_cuda-134_arch-x86_64.yaml
+
 conda activate cugraph_gnn_dev
 ```
 

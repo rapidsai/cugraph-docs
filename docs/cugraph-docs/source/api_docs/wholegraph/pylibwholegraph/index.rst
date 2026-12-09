@@ -1,8 +1,7 @@
 pylibwholegraph API
 ===================
 
-The APIs below are the public WholeGraph Python and PyTorch interfaces in the
-27.02 nightly package.
+The APIs below are the public WholeGraph Python and PyTorch interfaces in the nightly package.
 
 .. toctree::
    :maxdepth: 2
