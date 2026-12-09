@@ -1,6 +1,6 @@
 # Install WholeGraph
 
-WholeGraph 27.02 is distributed as two packages:
+WholeGraph is distributed as two packages:
 
 - `libwholegraph` contains the native C/CUDA library.
 - `pylibwholegraph` contains the Python and PyTorch-facing API and depends on
@@ -12,7 +12,7 @@ WSL2.
 
 ## Conda
 
-Install the Python API and native dependency from the 27.02 nightly channel:
+Install the Python API and native dependency from the nightly channel:
 
 ```bash
 conda install \
@@ -34,7 +34,7 @@ NVIDIA driver.
 
 ## pip
 
-CUDA-X wheels use a CUDA-major suffix. For CUDA 13, install the 27.02 nightly
+CUDA-X wheels use a CUDA-major suffix. For CUDA 13, install the nightly
 Python package with:
 
 ```bash
