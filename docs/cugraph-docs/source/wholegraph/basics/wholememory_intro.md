@@ -11,7 +11,7 @@ communication channel used by collective and remote operations. Communicators
 can be split into subgroups, including local-device, local-node, and local
 MNNVL groups when the platform supports them.
 
-The 26.10 native API supports NCCL and NVSHMEM distributed backends. Call
+The native API supports NCCL and NVSHMEM distributed backends. Call
 `wholememory_communicator_support_type_location` or the corresponding
 `pylibwholegraph` methods before assuming a particular memory-type and
 location combination is available on a system.
@@ -43,7 +43,7 @@ and local starting positions through the native API.
 ## WholeMemory tensors
 
 A WholeMemory tensor associates a storage handle with data type, shape, stride,
-and storage-offset metadata. The 26.10 tensor description supports up to eight
+and storage-offset metadata. The tensor description supports up to eight
 dimensions. The first dimension is partitioned across ranks; subtensors retain
 access to their root tensor.
 
@@ -65,7 +65,7 @@ A WholeMemory embedding is a two-dimensional tensor specialized for embedding
 lookups and training. It can use cache policies and sparse optimizers. The
 native API exposes SGD, Lazy Adam, RMSProp, and AdaGrad optimizer types.
 
-Some combinations have additional constraints. In 26.10, hierarchy embeddings
+Some combinations have additional constraints. Hierarchy embeddings
 do not support NVSHMEM or cache policies, and distributed NVSHMEM embeddings do
 not support caching. Use the API's capability checks and raised errors rather
 than assuming every combination is valid.

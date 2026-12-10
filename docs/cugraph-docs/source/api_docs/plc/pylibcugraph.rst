@@ -3,7 +3,7 @@ pylibcugraph API
 
 ``pylibcugraph`` provides lower-level Python bindings to ``libcugraph_c``.
 The reference is organized by functional area and lists the public classes and
-callables exported by the 26.10 nightly package.
+callables exported by the nightly package.
 
 .. toctree::
    :maxdepth: 2
