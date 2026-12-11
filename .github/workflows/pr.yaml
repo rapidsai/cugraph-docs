@@ -42,7 +42,6 @@ jobs:
       matrix_type: pull-request
   docs-build:
     needs: [docs-build-matrix, checks]
-    secrets: inherit # zizmor: ignore[secrets-inherit]
     uses: rapidsai/shared-workflows/.github/workflows/custom-job.yaml@main
     strategy:
       fail-fast: false
