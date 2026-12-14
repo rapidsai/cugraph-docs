@@ -122,11 +122,9 @@ for DEP in "${DEPENDENCIES[@]}"; do
   done
 
   # references in install docs
-  for FILE in \
-    docs/cugraph-docs/source/wholegraph/installation/getting_wholegraph.md; \
-  do
-    sed_runner "/${DEP}\(-cu[[:digit:]]\{2\}\)\{0,1\}==/ s/==.*/==${NEXT_SHORT_TAG_PEP440}.*/g" "${FILE}"
-  done
+  sed_runner \
+    "/${DEP}\(-cu[[:digit:]]\{2\}\)\{0,1\}==/ s/==.*/==${NEXT_SHORT_TAG_PEP440}.*/g" \
+    docs/cugraph-docs/source/wholegraph/installation/getting_wholegraph.md
 done
 
 # CI files - context-aware branch references
