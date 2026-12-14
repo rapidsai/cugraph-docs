@@ -112,6 +112,7 @@ DEPENDENCIES=(
   cugraph-pyg
   libcugraph
   libcugraph_etl
+  libwholegraph
   nx-cugraph
   pylibcugraph
   pylibwholegraph
@@ -123,7 +124,11 @@ for DEP in "${DEPENDENCIES[@]}"; do
 
   # references in install docs
   sed_runner \
-    "/${DEP}\(-cu[[:digit:]]\{2\}\)\{0,1\}==/ s/==.*/==${NEXT_SHORT_TAG_PEP440}.*/g" \
+    "/${DEP}\(-cu[[:digit:]]\{2\}\)\{0,1\}==/ s/==[^\"]*/==${NEXT_SHORT_TAG_PEP440}.*/g" \
+    docs/cugraph-docs/source/wholegraph/installation/getting_wholegraph.md
+
+  sed_runner \
+    "s/\b${DEP}=[0-9][0-9.]*/${DEP}=${NEXT_SHORT_TAG_PEP440}/g" \
     docs/cugraph-docs/source/wholegraph/installation/getting_wholegraph.md
 done
 

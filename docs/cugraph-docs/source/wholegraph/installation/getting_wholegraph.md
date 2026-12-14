@@ -40,7 +40,7 @@ Python package with:
 ```bash
 python -m pip install \
   --extra-index-url=https://pypi.anaconda.org/rapidsai-wheels-nightly/simple \
-  "pylibwholegraph-cu13==27.02.*"
+  "pylibwholegraph-cu13==27.2.*"
 ```
 
 Use `pylibwholegraph-cu12` on a supported CUDA 12 configuration. Installing
