@@ -20,5 +20,5 @@ pip install 'nx-cugraph-cu13==26.12.*'
 pip install 'nx-cugraph-cu12==26.12.*' --extra-index-url https://pypi.nvidia.com
 ```
 
-There are no nx-cugraph packages for RAPIDS 27.02 or later. For current
+There are no nx-cugraph packages for 27.02 or later. For current
 GPU graph analytics, use [cuGraph](../installation/getting_cugraph.md).
