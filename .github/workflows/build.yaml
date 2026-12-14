@@ -58,7 +58,6 @@ jobs:
   docs-build:
     needs: [docs-build-matrix]
     if: github.ref_type == 'branch'
-    secrets: inherit # zizmor: ignore[secrets-inherit]
     uses: rapidsai/shared-workflows/.github/workflows/custom-job.yaml@main
     strategy:
       fail-fast: false
