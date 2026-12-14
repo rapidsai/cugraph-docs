@@ -6,7 +6,7 @@ build installs both `libwholegraph` and `pylibwholegraph`.
 
 ## Prerequisites
 
-Use a Linux system and CUDA version supported by RAPIDS.
+Use a supported Linux system and CUDA version.
 See https://docs.nvidia.com/datascience/platform-support/
 
 ```bash
