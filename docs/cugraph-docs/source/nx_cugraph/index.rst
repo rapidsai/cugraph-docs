@@ -6,8 +6,7 @@ The final release of nx-cugraph is 26.12. See https://docs.nvidia.com/datascienc
 For supported GPU graph analytics, use the :doc:`cuGraph Python API
 <../api_docs/cugraph/index>` directly.
 
-The pages below describe the final release and earlier versions. Their
-examples and benchmarks do not imply support with current RAPIDS packages.
+The pages below describe the final release and earlier versions.
 
 .. toctree::
    :maxdepth: 1
