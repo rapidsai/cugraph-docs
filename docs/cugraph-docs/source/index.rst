@@ -64,8 +64,7 @@ components.
 cuGraph Using NetworkX Code
 ---------------------------
 
-nx-cugraph was deprecated in RAPIDS 26.12, its final release, and is not
-included in RAPIDS 27.02 or later. See the :doc:`retirement notice
+The final release of nx-cugraph was 26.12. See the :doc:`retirement notice
 <nx_cugraph/index>`. Use the cuGraph API directly for supported GPU graph
 analytics.
 
