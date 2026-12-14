@@ -51,14 +51,14 @@ For the range of supported Python versions, operating systems, etc. see https://
 
 ## pip
 
-cuGraph, and all of RAPIDS, is available via pip.
+cuGraph is available via `pip`.
 
 ```shell
 # CUDA 13
-pip install cugraph-cu13 --extra-index-url=https://pypi.nvidia.com
+pip install cugraph-cu13
 
 # CUDA 12
-pip install cugraph-cu12 --extra-index-url=https://pypi.nvidia.com
+pip install cugraph-cu12
 ```
 
 Also available:
