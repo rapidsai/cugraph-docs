@@ -1,9 +1,7 @@
 nx-cugraph retirement
 =====================
 
-nx-cugraph was deprecated in RAPIDS 26.12, its final release. It is not
-included in RAPIDS 27.02 or later. Nightly builds continue only for the
-26.12 release line through its final release.
+The final release of nx-cugraph is 26.12. See https://docs.nvidia.com/datascience/notices/rsn0066/.
 
 For supported GPU graph analytics, use the :doc:`cuGraph Python API
 <../api_docs/cugraph/index>` directly.
