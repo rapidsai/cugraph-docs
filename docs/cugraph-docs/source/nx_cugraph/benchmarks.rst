@@ -3,8 +3,7 @@ Benchmarks
 
 .. warning::
 
-   Historical documentation: nx-cugraph was deprecated in RAPIDS 26.12
-   and is not included in RAPIDS 27.02 or later.
+   Historical documentation: the final release of nx-cugraph was 26.12.
 
 This page presents the performance of algorithms currently supported by ``nx-cugraph`` across four graphs of varying sizes.
 
