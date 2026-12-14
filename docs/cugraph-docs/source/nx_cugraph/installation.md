@@ -14,7 +14,7 @@ Or install the final wheel for the appropriate CUDA major version:
 
 ```bash
 # CUDA 13
-pip install 'nx-cugraph-cu13==26.12.*' --extra-index-url https://pypi.nvidia.com
+pip install 'nx-cugraph-cu13==26.12.*'
 
 # CUDA 12
 pip install 'nx-cugraph-cu12==26.12.*' --extra-index-url https://pypi.nvidia.com
