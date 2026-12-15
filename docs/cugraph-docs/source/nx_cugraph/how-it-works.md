@@ -1,3 +1,5 @@
+> **Historical documentation:** the final release of nx-cugraph was 26.12.
+
 # How it Works
 
 NetworkX has the ability to **dispatch function calls to separately-installed third-party backends**.

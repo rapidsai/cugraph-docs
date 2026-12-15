@@ -113,7 +113,6 @@ DEPENDENCIES=(
   libcugraph
   libcugraph_etl
   libwholegraph
-  nx-cugraph
   pylibcugraph
   pylibwholegraph
 )
