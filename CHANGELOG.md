@@ -1,3 +1,24 @@
+# cugraph-docs 26.12.00 (9 Dec 2026)
+
+### 🛠️ Improvements
+* docs-build: switch to RTX Pro 6000 by @jameslamb in https://github.com/rapidsai/cugraph-docs/pull/229
+* RM unused version-map parameter from GHA workflows by @josephine-wolf-oberholtzer in https://github.com/rapidsai/cugraph-docs/pull/232
+* Use new `verify-dependencies` hook from pre-commit-hooks by @KyleFromNVIDIA in https://github.com/rapidsai/cugraph-docs/pull/233
+* Update Doxygen to 1.18.0 by @vuule in https://github.com/rapidsai/cugraph-docs/pull/231
+* X-ORG-410: Integrate archived docs into version switcher by @josephine-wolf-oberholtzer in https://github.com/rapidsai/cugraph-docs/pull/235
+* Drop Python 3.11 support by @jameslamb in https://github.com/rapidsai/cugraph-docs/pull/241
+* Docs update - Issue 230 by @BradReesWork in https://github.com/rapidsai/cugraph-docs/pull/237
+* Remove CI telemetry setup and reporting by @jameslamb in https://github.com/rapidsai/cugraph-docs/pull/242
+* Build and test with CUDA 13.4.3 by @jameslamb in https://github.com/rapidsai/cugraph-docs/pull/243
+* ci: Revert matrix_type overrides in for CUDA 13.4 by @jameslamb in https://github.com/rapidsai/cugraph-docs/pull/245
+* Seed pre-commit cache from main builds by @bdice in https://github.com/rapidsai/cugraph-docs/pull/238
+
+## New Contributors
+* @KyleFromNVIDIA made their first contribution in https://github.com/rapidsai/cugraph-docs/pull/233
+* @vuule made their first contribution in https://github.com/rapidsai/cugraph-docs/pull/231
+
+**Full Changelog**: https://github.com/rapidsai/cugraph-docs/compare/v26.12.00a...release/26.12
+
 # cugraph-docs 26.10.00 (7 Oct 2026)
 
 ### 🐛 Bug Fixes

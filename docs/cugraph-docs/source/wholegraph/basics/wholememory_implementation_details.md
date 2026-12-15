@@ -31,7 +31,7 @@ logical record is never split between partitions.
 The following figure shows 15 data blocks distributed over four GPUs.
 ![WholeMemory Layout](../imgs/general_wholememory.png)
 
-WholeMemory tensor descriptions support up to eight dimensions in 26.10. The
+WholeMemory tensor descriptions support up to eight dimensions. The
 first dimension is partitioned across ranks. The following two-dimensional
 example uses one row as its data granularity:
 ![WholeMemory Tensor Layout](../imgs/wholememory_tensor.png)
@@ -78,4 +78,4 @@ access uses explicit communication.
 Hierarchy WholeMemory creates a local communicator for ranks in the same
 topology domain and a cross communicator between domains. Gather operations can
 route indices and data through those two levels. Capability and backend
-restrictions are exposed by the 26.10 API and should be checked at runtime.
+restrictions are exposed by the API and should be checked at runtime.
